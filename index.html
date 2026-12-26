@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burger Kaur Ratia — EAT IT, repEAT IT | Burgers, Coffee, Pizza &amp; Wraps</title>
+  <meta name="description" content="Burger Kaur, Tohana Road near ICICI Bank, Ratia, Haryana. EAT IT, repEAT IT — crispy burgers, spicy paneer wraps, loaded pizzas, cheesy garlic bread &amp; thick cold coffee. Order direct on WhatsApp.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <meta property="og:title" content="Burger Kaur Ratia — EAT IT, repEAT IT">
+  <meta property="og:description" content="Tohana Road, Ratia's favourite spot for crispy burgers, paneer wraps, pizzas &amp; cold coffee. Order direct on WhatsApp — zero commission.">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Burger Kaur Home">
+        <span class="brand-logo-wrap">
+          <img src="images/burgerkaur-logo.png" alt="Burger Kaur Official Logo">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Burger Kaur</span>
+          <span class="brand-loc">Tohana Rd · Ratia</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#favourites">Favourites</a>
+        <a href="#menu">Menu</a>
+        <a href="#combos">Combos</a>
+        <a href="#about">Reviews</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="bag-btn" id="openBagBtn" aria-label="Open order bag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>Order</span>
+          <span class="bag-count" id="navBagCount">0</span>
+        </button>
+
+        <a href="https://wa.me/918059681313?text=Hello%20Burger%20Kaur%20Ratia!%20I%20would%20like%20to%20order." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span class="nav-wa-text">WhatsApp</span>
+        </a>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="images/hero.jpg" alt="Crispy golden cheese burger, fries and cold coffee at Burger Kaur Ratia">
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-slogan-row">
+            <span class="slogan-ribbon">EAT IT, repEAT IT</span>
+            <span class="hero-eyebrow">Near ICICI Bank · Ratia</span>
+          </div>
+          <h1>Crisp burgers.<br><span>Thick coffee.</span><br>Ratia’s own!</h1>
+          <p class="hero-lead">Serving Tohana Road since 2020 with crunchy veg burgers, spicy paneer wraps, loaded cheesy pizzas, and chilled cold coffee — order straight on WhatsApp with zero extra commission.</p>
+          <div class="hero-cta-row">
+            <a href="#menu" class="btn btn-red">
+              <span>Explore Full Menu</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="tel:+918059681313" class="btn btn-outline-light">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Call 8059-68-1313</span>
+            </a>
+          </div>
+          <div class="hero-meta-row">
+            <span class="hero-meta-item"><span class="star">★</span> 4.3 / 5 (288+ Google Reviews)</span>
+            <span class="hero-meta-item">Mon–Sat 10–10 · Sun 9–10</span>
+            <span class="hero-meta-item">Dine-in · Takeaway · Delivery</span>
+          </div>
+        </div>
+
+        <!-- Official Burger Kaur Mascot Badge Card -->
+        <div class="hero-logo-card" aria-label="Official Burger Kaur Ratia Logo">
+          <div class="hero-logo-inner">
+            <img src="images/burgerkaur-logo.png" alt="Burger Kaur smiling mascot emblem with wheat stalks and red banner">
+          </div>
+          <div class="hero-logo-caption">EAT IT, repEAT IT</div>
+          <div class="hero-logo-sub">8059-68-1313 &bull; 8059-78-1313</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marigold Yellow Signature Ticker Strip -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>EAT IT, repEAT IT</span><span class="ticker-dot"></span>
+        <span>Burger Kaur Ratia</span><span class="ticker-dot"></span>
+        <span>4.3 ★ Google Rated</span><span class="ticker-dot"></span>
+        <span>100% Vegetarian</span><span class="ticker-dot"></span>
+        <span>Direct WhatsApp Orders</span><span class="ticker-dot"></span>
+        <span>Near ICICI Bank, Tohana Road</span><span class="ticker-dot"></span>
+        <span>EAT IT, repEAT IT</span><span class="ticker-dot"></span>
+        <span>Burger Kaur Ratia</span><span class="ticker-dot"></span>
+        <span>4.3 ★ Google Rated</span><span class="ticker-dot"></span>
+        <span>100% Vegetarian</span><span class="ticker-dot"></span>
+        <span>Direct WhatsApp Orders</span><span class="ticker-dot"></span>
+        <span>Near ICICI Bank, Tohana Road</span><span class="ticker-dot"></span>
+      </div>
+    </div>
+
+    <!-- Signature Favourites -->
+    <section class="section" id="favourites">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Most Loved In Ratia</p>
+            <h2 class="section-title">What foodies order<br>on repeat.</h2>
+          </div>
+          <p class="section-desc">Freshly toasted buns, smoky paneer, stretching cheese, and chilled coffees — tap any dish to add straight to your WhatsApp order bag.</p>
+        </div>
+
+        <div class="sig-grid">
+          <article class="sig-card span-6 reveal">
+            <div class="sig-img-wrap">
+              <img src="images/wrap.jpg" alt="Spicy Paneer Tikka Wrap sliced diagonally with mint mayo">
+              <span class="sig-tag">Most Ordered</span>
+            </div>
+            <div class="sig-body">
+              <div class="sig-top">
+                <h3 class="sig-title">Spicy Paneer Tikka Wrap</h3>
+                <span class="sig-price">₹139</span>
+              </div>
+              <p class="sig-text">Charred spiced paneer cubes, melted cheese, crisp cabbage, red onions, and creamy mint mayo grilled tight inside a warm tortilla.</p>
+              <div class="sig-foot">
+                <span class="sig-meta"><span class="veg-mark"></span> Pure Veg</span>
+                <div data-sig-ctrl="wr-paneer"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="sig-card span-6 reveal">
+            <div class="sig-img-wrap">
+              <img src="images/pizza.jpg" alt="Loaded Paneer Tikka Pizza with bell peppers, olives and melted cheese">
+              <span class="sig-tag">Party Favourite</span>
+            </div>
+            <div class="sig-body">
+              <div class="sig-top">
+                <h3 class="sig-title">Loaded Paneer Tikka Pizza (8")</h3>
+                <span class="sig-price">₹229</span>
+              </div>
+              <p class="sig-text">Blistered golden crust topped with spiced paneer, sweet corn, roasted bell peppers, black olives, and generous mozzarella pull.</p>
+              <div class="sig-foot">
+                <span class="sig-meta"><span class="veg-mark"></span> Pure Veg</span>
+                <div data-sig-ctrl="pz-loaded"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="sig-card span-4 reveal">
+            <div class="sig-img-wrap">
+              <img src="images/garlic-bread.jpg" alt="Cheesy Stuffed Garlic Breadsticks with creamy herb dip">
+              <span class="sig-tag">Shareable</span>
+            </div>
+            <div class="sig-body">
+              <div class="sig-top">
+                <h3 class="sig-title">Cheesy Garlic Bread</h3>
+                <span class="sig-price">₹129</span>
+              </div>
+              <p class="sig-text">Warm herb-butter breadsticks stuffed with bubbling mozzarella, chili flakes, and tangy dip.</p>
+              <div class="sig-foot">
+                <span class="sig-meta"><span class="veg-mark"></span> Pure Veg</span>
+                <div data-sig-ctrl="sd-garlic"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="sig-card span-4 reveal">
+            <div class="sig-img-wrap">
+              <img src="images/drinks.jpg" alt="Creamy Cold Coffee with chocolate swirl and Virgin Mint Mojito">
+              <span class="sig-tag">Chilled Duo</span>
+            </div>
+            <div class="sig-body">
+              <div class="sig-top">
+                <h3 class="sig-title">Thick Cold Coffee</h3>
+                <span class="sig-price">₹109</span>
+              </div>
+              <p class="sig-text">Signature roasted blend whipped frosty thick with chocolate drizzle and creamy foam.</p>
+              <div class="sig-foot">
+                <span class="sig-meta"><span class="veg-mark"></span> Served Chilled</span>
+                <div data-sig-ctrl="dr-coldcoffee"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="sig-card span-4 reveal">
+            <div class="sig-img-wrap">
+              <img src="images/hero.jpg" alt="Double Cheese Crunch Burger on toasted sesame bun">
+              <span class="sig-tag">House Classic</span>
+            </div>
+            <div class="sig-body">
+              <div class="sig-top">
+                <h3 class="sig-title">Double Cheese Burger</h3>
+                <span class="sig-price">₹119</span>
+              </div>
+              <p class="sig-text">Extra-crispy golden patty, molten cheddar, fresh tomato, crunch lettuce, and smoky house sauce.</p>
+              <div class="sig-foot">
+                <span class="sig-meta"><span class="veg-mark"></span> Pure Veg</span>
+                <div data-sig-ctrl="bg-cheese"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Interactive Menu -->
+    <section class="section section-alt" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Full Café Menu</p>
+            <h2 class="section-title">Pick your cravings.<br>Order on WhatsApp.</h2>
+          </div>
+          <p class="section-desc">Filter by category, build your bag, and send an itemized order directly to Burger Kaur’s counter — no app needed, zero commission.</p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Menu categories"></div>
+          <div class="menu-note">
+            <span class="veg-mark"></span>
+            <span>100% Vegetarian · Freshly Made</span>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+        <p class="menu-disclaimer">Sample demo menu &amp; indicative prices shown for preview — exact printed rate card can be updated anytime.</p>
+      </div>
+    </section>
+
+    <!-- Value Combos (Storefront Marigold Yellow Section!) -->
+    <section class="section section-yellow" id="combos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Combos &amp; Party Packs</p>
+            <h2 class="section-title">Bigger smiles,<br>better prices.</h2>
+          </div>
+          <p class="section-desc">Made for college hangouts, birthday celebrations, and cozy weekend feasts right in Ratia.</p>
+        </div>
+
+        <div class="combos-grid">
+          <article class="combo-card reveal">
+            <span class="combo-label">Solo Treat</span>
+            <h3 class="combo-title">Student Snack Combo</h3>
+            <ul class="combo-items">
+              <li>Crispy Aloo Tikki Burger</li>
+              <li>Salted Crinkle Fries</li>
+              <li>Fresh Mint Virgin Mojito</li>
+            </ul>
+            <div class="combo-foot">
+              <div class="combo-price-wrap">
+                <span class="combo-price">₹149</span>
+                <span class="combo-old">₹207</span>
+              </div>
+              <button type="button" class="combo-add" data-combo="cb-student">Order Combo</button>
+            </div>
+          </article>
+
+          <article class="combo-card reveal">
+            <span class="combo-label">Best Value · Save ₹117</span>
+            <h3 class="combo-title">Friends Hangout Pack</h3>
+            <ul class="combo-items">
+              <li>2× Double Cheese Crunch Burgers</li>
+              <li>1× Spicy Paneer Tikka Wrap</li>
+              <li>1× Peri-Peri Crinkle Fries</li>
+              <li>2× Signature Thick Cold Coffees</li>
+            </ul>
+            <div class="combo-foot">
+              <div class="combo-price-wrap">
+                <span class="combo-price">₹399</span>
+                <span class="combo-old">₹516</span>
+              </div>
+              <button type="button" class="combo-add" data-combo="cb-friends">Order Combo</button>
+            </div>
+          </article>
+
+          <article class="combo-card reveal">
+            <span class="combo-label">Small Parties</span>
+            <h3 class="combo-title">Family Pizza Feast</h3>
+            <ul class="combo-items">
+              <li>Loaded Paneer Tikka Pizza (8")</li>
+              <li>Tohana Road Farmfresh Pizza (8")</li>
+              <li>Cheesy Stuffed Garlic Bread</li>
+              <li>2× Mint Virgin Mojitos</li>
+            </ul>
+            <div class="combo-foot">
+              <div class="combo-price-wrap">
+                <span class="combo-price">₹549</span>
+                <span class="combo-old">₹735</span>
+              </div>
+              <button type="button" class="combo-add" data-combo="cb-family">Order Combo</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Reviews -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="story-split">
+          <div class="story-media reveal">
+            <img src="images/interior.jpg" alt="Warm inviting café seating and lighting vibe">
+          </div>
+          <div class="reveal">
+            <p class="section-kicker">Since 2020 · Ratia</p>
+            <h2 class="section-title" style="margin-bottom:16px;">Your favourite hangout near ICICI Bank.</h2>
+            <p style="color:var(--text-muted); margin-bottom:14px;">Since opening on Tohana Road in 2020, Burger Kaur has become Ratia’s go-to yellow-and-black stop for crisp burgers, cheesy pizzas, spicy paneer wraps, and thick cold coffee.</p>
+            <p style="color:var(--text-muted);">Clean seating, friendly owners, quick service, and honest pocket-friendly prices — perfect for catching up with friends or booking small birthday parties.</p>
+            <div class="story-points">
+              <div class="story-stat">
+                <strong>4.3 ★</strong>
+                <span>288+ Google Reviews</span>
+              </div>
+              <div class="story-stat">
+                <strong>Since 2020</strong>
+                <span>Trusted on Tohana Road</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“Flavorful paneer wraps, crispy burgers, and cheesy pizzas that taste great and stay easy on the pocket — great for small group outings.”</p>
+            <span class="review-source">Google Review Highlight · Menu &amp; Taste</span>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“Prompt service, welcoming staff, and attentive owners who keep the vibe friendly and comfortable every time you drop in.”</p>
+            <span class="review-source">Google Review Highlight · Hospitality</span>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“Clean, neat dining space with a cozy atmosphere on Tohana Road — one of the best spots for coffee and fast food in Ratia.”</p>
+            <span class="review-source">Google Review Highlight · Ambience</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Burger Kaur (With REAL Storefront Photo!) -->
+    <section class="section section-alt" id="visit">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="visit-card reveal">
+            <div>
+              <p class="section-kicker">Visit Burger Kaur</p>
+              <h2 class="section-title" style="margin-bottom:10px;">Spot the yellow sign on Tohana Road.</h2>
+              <p style="color:var(--text-muted);">Walk in for dine-in, call ahead for quick takeaway, or send your order straight on WhatsApp.</p>
+            </div>
+
+            <div class="storefront-box">
+              <div class="storefront-thumb">
+                <img src="images/storefront.jpg" alt="Real storefront of Burger Kaur on Tohana Road, Ratia, Haryana">
+              </div>
+              <div class="storefront-info">
+                <h3>Burger Kaur — Ratia</h3>
+                <p>Near ICICI Bank, Tohana Road, Baslan Mohalla, Ratia, Fatehabad, Haryana 125051</p>
+                <div class="storefront-phones">
+                  <a href="tel:+918059681313">Call: 8059-68-1313</a>
+                  <a href="tel:+918059781313">Alt: 8059-78-1313</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-list">
+              <div class="info-row">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </span>
+                <div>
+                  <div class="info-label">Opening Hours</div>
+                  <div class="info-value">Mon – Sat: 10:00 AM – 10:00 PM &bull; Sunday: 9:00 AM – 10:00 PM</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="visit-actions">
+              <a href="https://maps.google.com/?q=BurgerKaur+Tohana+Road+Baslan+Mohalla+Ratia+Haryana" target="_blank" rel="noopener noreferrer" class="btn btn-red btn-sm">
+                <span>Google Maps</span>
+              </a>
+              <a href="https://instagram.com/burgerkaur" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-sm">
+                <span>Instagram @burgerkaur</span>
+              </a>
+              <a href="https://www.youtube.com/@burgerkaur" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-sm">
+                <span>YouTube</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Instant Table / Birthday Booking Form -->
+          <div class="booking-panel reveal">
+            <h3>Book a Table or Small Party</h3>
+            <p>Planning a birthday, friends meetup, or family dinner? Send your details straight to Burger Kaur’s WhatsApp.</p>
+            <form id="bookingForm">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="bookName">Your Name</label>
+                  <input type="text" id="bookName" placeholder="e.g. Aman Singh" required>
+                </div>
+                <div class="field">
+                  <label for="bookPhone">Phone Number</label>
+                  <input type="tel" id="bookPhone" placeholder="e.g. 98123 45678" required>
+                </div>
+                <div class="field">
+                  <label for="bookGuests">Group Size</label>
+                  <select id="bookGuests">
+                    <option>2 – 4 Guests</option>
+                    <option>5 – 8 Guests</option>
+                    <option>9 – 15 Guests</option>
+                    <option>15+ Group Celebration</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="bookOccasion">Occasion</label>
+                  <select id="bookOccasion">
+                    <option>Casual Hangout</option>
+                    <option>Birthday Celebration</option>
+                    <option>Family Dinner</option>
+                    <option>College / Team Party</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label for="bookTime">Preferred Date &amp; Time</label>
+                  <input type="text" id="bookTime" placeholder="e.g. Saturday evening around 7:30 PM">
+                </div>
+              </div>
+              <button type="submit" class="btn btn-whatsapp booking-submit">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                <span>Confirm on WhatsApp</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#top" class="brand">
+          <span class="brand-logo-wrap">
+            <img src="images/burgerkaur-logo.png" alt="Burger Kaur Official Logo">
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Burger Kaur</span>
+            <span class="brand-loc">EAT IT, repEAT IT</span>
+          </span>
+        </a>
+
+        <div class="footer-links">
+          <a href="#favourites">Favourites</a>
+          <a href="#menu">Menu</a>
+          <a href="#combos">Combos</a>
+          <a href="https://instagram.com/burgerkaur" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.youtube.com/@burgerkaur" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="tel:+918059681313">8059-68-1313</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Burger Kaur, Tohana Road, Ratia, Haryana.</span>
+        <span class="demo-tag">Sample Website Preview · Ready for Live Launch</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Cart Bar -->
+  <div class="float-cart" id="floatCart" role="status" aria-live="polite">
+    <div class="float-cart-info">
+      <strong id="floatCartTotal">₹0</strong>
+      <span id="floatCartCount">0 items</span>
+    </div>
+    <button type="button" class="btn btn-yellow btn-sm" id="openFloatCartBtn">
+      <span>Review &amp; Order</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Slide-Over WhatsApp Order Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="drawer" aria-label="Order summary drawer">
+    <div class="drawer-head">
+      <h2>Your Order</h2>
+      <button type="button" class="drawer-close" id="closeDrawerBtn" aria-label="Close order drawer">&times;</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="cart-empty" id="cartEmpty">
+        <strong>Your bag is empty</strong>
+        <p>Pick your favourite burgers, wraps, pizzas, or cold coffee from the menu to order on WhatsApp.</p>
+      </div>
+
+      <div class="cart-list" id="cartList"></div>
+
+      <div class="order-details" id="orderDetails" style="display:none;">
+        <div class="order-type-tabs" role="tablist">
+          <button type="button" class="order-type-btn active" data-type="Delivery">Delivery</button>
+          <button type="button" class="order-type-btn" data-type="Takeaway">Takeaway</button>
+          <button type="button" class="order-type-btn" data-type="Dine-in">Dine-in</button>
+        </div>
+
+        <div class="drawer-field">
+          <label for="custName">Your Name</label>
+          <input type="text" id="custName" placeholder="e.g. Rohit Kumar">
+        </div>
+        <div class="drawer-field">
+          <label for="custAddress" id="custAddressLabel">Delivery Address in Ratia</label>
+          <input type="text" id="custAddress" placeholder="e.g. Near Main Bus Stand, Ward 9">
+        </div>
+        <div class="drawer-field">
+          <label for="custNote">Special Request (Optional)</label>
+          <input type="text" id="custNote" placeholder="e.g. Extra spicy, less ice in coffee">
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-foot" id="drawerFoot" style="display:none;">
+      <div class="summary-row">
+        <span>Items Subtotal</span>
+        <span id="summarySubtotal">₹0</span>
+      </div>
+      <div class="summary-row">
+        <span>Platform Commission</span>
+        <span style="color:var(--bk-green); font-weight:800;">₹0 (Direct Order)</span>
+      </div>
+      <div class="summary-total">
+        <span>Estimated Total</span>
+        <span id="summaryTotal">₹0</span>
+      </div>
+      <button type="button" class="btn btn-whatsapp drawer-cta" id="sendOrderBtn">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+        </svg>
+        <span>Send Order on WhatsApp</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
